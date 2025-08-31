@@ -1,0 +1,26 @@
+{
+  "name": "virtual-study-group-platform",
+  "version": "1.0.0",
+  "description": "An online platform where students can create/join study groups, schedule virtual meetings, and share resources",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx live-server --port=3000"
+  },
+  "keywords": [
+    "study-group",
+    "education",
+    "virtual-meetings",
+    "student-platform",
+    "collaboration"
+  ],
+  "author": "Study Platform Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.4"
+  }
+}
